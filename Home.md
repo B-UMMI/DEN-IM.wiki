@@ -6,7 +6,7 @@ It's built in nextflow, allowing out of the box high-level parallelization so it
 
 For installation instructions, visit the [Getting Started](https://github.com/assemblerflow/DEN-IM/wiki/Getting-started) section or the [README page](https://github.com/assemblerflow/DEN-IM/blob/master/README.md) in the GitHub project.
 
-Easy to follow instructions on how to run the DEN-IM workflow can be found in the [How to Run DEN-IM Workflow](https://github.com/assemblerflow/DEN-IM/wiki/How-to-Run-DEN-IM) page, including a tutorial on how to set the parameters in the nextflow config files. Alternatively, you can have a look at the TL;DR instructions!
+Easy to follow instructions on how to run the DEN-IM workflow can be found in the [How to Run DEN-IM Workflow](https://github.com/assemblerflow/DEN-IM/wiki/How-to-Run-DEN-IM) page, including a tutorial on how to set the parameters in the nextflow config files. Alternatively, you can have a look at the [TL;DR!](https://github.com/assemblerflow/DEN-IM/wiki/TL;DR!) instructions!
 
 Output Files HERE!
 
