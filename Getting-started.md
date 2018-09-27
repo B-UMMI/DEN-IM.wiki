@@ -10,6 +10,7 @@ All components of DEN-IM are executed in docker containers, which means that you
     - [Docker](https://www.nextflow.io/docs/latest/docker.html),
     - [Singularity](https://www.nextflow.io/docs/latest/singularity.html),
     - Shifter (undocumented)
+
 If you already have any one of these installed, you are good to go. If not, you’ll need to install one.
 
 If you want a local installation of DEN-IM, you can clone this repository with `git clone XX`, and all files will e cloned to your local machine.
