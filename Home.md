@@ -13,4 +13,4 @@ Output Files HERE!
 To personalize DEN-IM's container technology, you can follow the How to use Docker, and the How to use Singularity tutorial. If you are using an HPC facility, please refer to How to run DEN-IM on a HPC section. 
 For Amazon Web Services (AWS) instructions, refer to the How to run DEN-IM on AWS page.  
 
-Any issues, comments or concerns please visit the GitHub Issues page or contact us at <cimendes@medicina.ulisboa.pt>
+Any issues, comments or concerns please visit the [GitHub Issues](https://github.com/assemblerflow/DEN-IM/issues) page or contact us at <cimendes@medicina.ulisboa.pt>
