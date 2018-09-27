@@ -6,7 +6,9 @@ It's built in nextflow, allowing out of the box high-level parallelization so it
 
 For installation instructions, visit the [Getting Started](https://github.com/assemblerflow/DEN-IM/wiki/Getting-started) section or the [README page](https://github.com/assemblerflow/DEN-IM/blob/master/README.md) in the GitHub project.
 
-Easy to follow instructions on how to run the DEN-IM workflow can be found in the How to Run DEN-IM page, including a tutorial on how to set the parameters in the `nextflow.config` file, and describe the files that will be produced in output. Alternatively, you can have a look at the TL;DR instructions!
+Easy to follow instructions on how to run the DEN-IM workflow can be found in the [How to Run DEN-IM Workflow](https://github.com/assemblerflow/DEN-IM/wiki/How-to-Run-DEN-IM) page, including a tutorial on how to set the parameters in the nextflow config files. Alternatively, you can have a look at the TL;DR instructions!
+
+Output Files HERE!
 
 To personalize DEN-IM's container technology, you can follow the How to use Docker, and the How to use Singularity tutorial. If you are using an HPC facility, please refer to How to run DEN-IM on a HPC section. 
 For Amazon Web Services (AWS) instructions, refer to the How to run DEN-IM on AWS page.  
