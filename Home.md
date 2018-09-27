@@ -4,7 +4,7 @@ DEN-IM (Dengue Virus Identification from Metagenomic and Targeted Sequencing) is
 
 It's built in nextflow, allowing out of the box high-level parallelization so it can be executed on any UNIX-like system, from local machines to high-performance computing facilities. 
 
-For installation instructions, visit the [Getting Started](https://github.com/assemblerflow/DEN-IM/wiki/Getting-started) section or the README page in the GitHub project.
+For installation instructions, visit the [Getting Started](https://github.com/assemblerflow/DEN-IM/wiki/Getting-started) section or the [README page](https://github.com/assemblerflow/DEN-IM/blob/master/README.md) in the GitHub project.
 
 Easy to follow instructions on how to run the DEN-IM workflow can be found in the How to Run DEN-IM page, including a tutorial on how to set the parameters in the `nextflow.config` file, and describe the files that will be produced in output. Alternatively, you can have a look at the TL;DR instructions!
 
