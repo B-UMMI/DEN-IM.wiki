@@ -1,8 +1,9 @@
-Welcome to the DEN-IM wiki.
+Welcome to the DEN-IM's wiki.
 
-DEN-IM (Dengue Virus Identification from Metagenomic and Targeted Sequencing) is a ready-to-use bioinformatic analysis workflow for the processing and phylogenetic analysis of DENV using paired-end Illumina raw sequencing data. 
+DEN-IM (Dengue Virus Identification from Metagenomic and Targeted Sequencing) is an automated Nextflow-based  workflow enabling the identification, serotyping, genotyping, and phylogenetic analysis of DENV data, both from shotgun and targeted metagenomics approaches.
+It is able to infer DENV coding sequence(CDS), identify serotype and genotype, and generate a phylogenetic tree. It can easily be run any UNIX-like system, from local machines to high-performance computing clusters, performing a comprehensive analysis without the requirement of extensive bioinformatics expertise.
 
-It's built in nextflow, allowing out of the box high-level parallelization so it can be executed on any UNIX-like system, from local machines to high-performance computing facilities. 
+As input DEN-IM accepts **raw paired-end Illumina sequencing reads**, and and informs the user with an interactive HTML report with information on the quality control, mapping, assembly typing and phylogenetic analysis, as well as all the output files of the whole pipeline. Due to it's Nextflow implementation, it allows out of the box high-level parallelization so it can be executed on any UNIX-like system, from local machines to high-performance computing facilities. 
 
 For installation instructions, visit the [Getting Started](https://github.com/assemblerflow/DEN-IM/wiki/Getting-started) section or the [README page](https://github.com/assemblerflow/DEN-IM/blob/master/README.md) in the GitHub project.
 
