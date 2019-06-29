@@ -87,7 +87,7 @@ Depending on the container engine used, you'll need to adjust the `-profile` par
 
 You can consult nextflow execution options by running the command `nextflow run  -h`. We recommend using the `-resume` option to resume a previous nextflow execution without loosing previous progress. We're running nextflow with Docker, so we set the `-profile Docker` option. 
 
-    $ nextflow run DEN-IM.nf -resume -profile docker
+    $ nextflow run DEN-IM.nf --fastq fastq/*_{1,2}.* -profile docker
     N E X T F L O W  ~  version 0.32.0
     Launching `DEN-IM.nf` [ridiculous_watson] - revision: ec76fe4a78
     
