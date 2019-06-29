@@ -1,4 +1,4 @@
-IN DEN-IM's pre-print we analysed two datasets to evaluate the DEN-IM workflow performance. One contained shotgun metagenomics sequencing data of patient samples and the other contained targeted metagenomics sequencing data obtained from [Parameswaran et al](). 
+IN DEN-IM's pre-print we analysed two datasets to evaluate the DEN-IM workflow performance. One contained shotgun metagenomics sequencing data of patient samples and the other contained targeted metagenomics sequencing data obtained from [Parameswaran et al](https://doi.org/10.1016/j.chom.2017.08.003). 
 
 ## Data availability
 The 106 DENV-3  targeted metagenomics paired-end short-read datasets are available under BioProject PRJNA394021. The 25 shotgun metagenomics dataset is available under  Bioproject PRJNA474413. The accession number for all the samples in the shotgun metagenomics dataset are available [here](https://www.biorxiv.org/content/biorxiv/early/2019/05/06/628073/DC3/embed/media-3.pdf). 
