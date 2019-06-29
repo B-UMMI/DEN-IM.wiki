@@ -109,6 +109,16 @@ You can consult nextflow execution options by running the command `nextflow run 
      [58/fa42b7] Submitted process > integrity_coverage_1_1 (SRR5821236)
 
      (...)
+    [25/4535d9] Submitted process > report_raxml_1_13 (raxml)
+    [8a/fb89a4] Submitted process > report (single)
+    [f5/d7104b] Submitted process > status (single)
+    [5f/dab9ea] Submitted process > compile_status_buffer (1)
+    [59/6eb4e0] Submitted process > compile_reports (1)
+    [65/f46488] Submitted process > compile_status
+    Completed at: Sat Jun 29 19:07:56 WEST 2019
+    Duration    : 1h 8m 42s
+    Success     : true
+    Exit status : 0
 
 
 ## 6. Checking the results
