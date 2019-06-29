@@ -7,9 +7,11 @@ As input DEN-IM accepts **raw paired-end sequencing reads**, and and informs the
 
 * For **installation instructions**, visit the [Getting Started](https://github.com/assemblerflow/DEN-IM/wiki/Getting-started) section or the [README page](https://github.com/assemblerflow/DEN-IM/blob/master/README.md) in the GitHub project.
 
-* Easy to follow instructions on **how to run the DEN-IM workflow** can be found in the [How to Run DEN-IM Workflow](https://github.com/assemblerflow/DEN-IM/wiki/How-to-Run-DEN-IM) page, including a tutorial on how to set the parameters in the nextflow config files. It also includes information on how to personalize resources and container images for DEN-IM execution.
+* Easy to follow instructions in a tutorial-like fashion on **how to run the DEN-IM workflow** can be found in the [How to Run DEN-IM Workflow](https://github.com/assemblerflow/DEN-IM/wiki/How-to-Run-DEN-IM) page, including how to set the parameters in the nextflow config files. It also includes information on how to personalize resources and container images for DEN-IM execution.
 Alternatively, you can have a look at the shorter [TL;DR!](https://github.com/assemblerflow/DEN-IM/wiki/TL;DR!) instructions!
 
 * Information on DEN-IM's **output** files and report is available in the [Output and Report](https://github.com/assemblerflow/DEN-IM/wiki/Outputs-and-Report) section.
 
-Any issues, comments or concerns please visit the [GitHub Issues](https://github.com/assemblerflow/DEN-IM/issues) page or contact us at <cimendes@medicina.ulisboa.pt>
+DEN-IM is available as a pre-print on [biorxiv](https://www.biorxiv.org/content/10.1101/628073v1)!
+
+Any issues, comments or concerns please visit the [GitHub Issues](https://github.com/B-UMMI/DEN-IM/issues) page or contact us at <cimendes@medicina.ulisboa.pt>
