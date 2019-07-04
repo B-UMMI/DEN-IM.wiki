@@ -5,10 +5,10 @@ It is able to infer DENV coding sequence (CDS), identify serotype and genotype, 
 
 As input DEN-IM accepts **raw paired-end sequencing reads**, and and informs the user with an interactive HTML report with information on the quality control, mapping, assembly typing and phylogenetic analysis, as well as all the output files of the whole pipeline. Due to it's Nextflow implementation, it allows out of the box high-level parallelization so it can be executed on any UNIX-like system, from local machines to high-performance computing facilities. 
 
-* For **installation instructions**, visit the [Getting Started](https://github.com/assemblerflow/DEN-IM/wiki/Getting-started) section or the [README page](https://github.com/assemblerflow/DEN-IM/blob/master/README.md) in the GitHub project.
+* For **installation instructions**, visit the [Getting Started](https://github.com/B-UMMI/DEN-IM/wiki/1.-Getting-Started) section or the [README page](https://github.com/assemblerflow/DEN-IM/blob/master/README.md) in the GitHub project.
 
-* Easy to follow instructions in a tutorial-like fashion on **how to run the DEN-IM workflow** can be found in the [How to Run DEN-IM Workflow](https://github.com/assemblerflow/DEN-IM/wiki/How-to-Run-DEN-IM) page, including how to set the parameters in the nextflow config files. It also includes information on how to personalize resources and container images for DEN-IM execution.
-Alternatively, you can have a look at the shorter [TL;DR!](https://github.com/assemblerflow/DEN-IM/wiki/TL;DR!) instructions!
+* Easy to follow instructions in a tutorial-like fashion on **how to run the DEN-IM workflow** can be found in the [How to Run DEN-IM Workflow](https://github.com/B-UMMI/DEN-IM/wiki/2.-How-to-Run-DEN-IM) page, including how to set the parameters in the nextflow config files. It also includes information on how to personalize resources and container images for DEN-IM execution.
+Alternatively, you can have a look at the shorter [TL;DR!](https://github.com/B-UMMI/DEN-IM/wiki/TL;DR!) instructions!
 
 * Information on DEN-IM's **output** files and report is available in the [Output and Report](https://github.com/assemblerflow/DEN-IM/wiki/Outputs-and-Report) section.
 
