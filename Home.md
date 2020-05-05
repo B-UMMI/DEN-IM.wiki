@@ -14,4 +14,6 @@ Alternatively, you can have a look at the shorter [TL;DR!](https://github.com/B-
 
 DEN-IM is available as a pre-print on [biorxiv](https://www.biorxiv.org/content/10.1101/628073v1)! The results for the two datasets analysed are available in the [Shotgun and a Targeted metagenomics datasets](https://github.com/B-UMMI/DEN-IM/wiki/5.-Shotgun-and-a-Targeted-metagenomics-datasets) section.
 
+DEN-IM is now published at Microbial Genomics! If you use it, please cite: Mendes CI, Lizarazo E, Machado MP, Silva DN, Tami A, Ramirez M, et al. DEN-IM: dengue virus genotyping from amplicon and shotgun metagenomic sequencing. Microb Genomics. 2020 Mar 5; Available from: https://www.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000328
+
 Any issues, comments or concerns please visit the [GitHub Issues](https://github.com/B-UMMI/DEN-IM/issues) page or contact us at <cimendes@medicina.ulisboa.pt>
